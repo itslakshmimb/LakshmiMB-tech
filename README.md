@@ -1,31 +1,49 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=INITIALIZING+LAKSHMI+MB+RESEARCH+CORE...;ARCHITECTING+HYBRID+QUANTUM-CLASSICAL+AI;DEPLOYING+SCALABLE+MLOPS+PIPELINES;REAL-TIME+INTELLIGENCE+SYSTEM+ONLINE;BEYOND+2026...&font=Fira+Code&size=26&center=true&width=800&height=60&color=00FF9D&duration=3000&pause=1000" alt="Terminal Loading" />
-</p>
-
----
-
-### 📡 CENTRAL INTELLIGENCE COMMAND
 <div align="center">
-  <img src="https://img.shields.io/badge/RESEARCH-ACTIVE-00FF9D?style=flat&logo=target" />
-  <img src="https://img.shields.io/badge/INFRASTRUCTURE-SCALABLE-00FF9D?style=flat&logo=kubernetes" />
-  <img src="https://img.shields.io/badge/QUANTUM_STATE-COHERENT-00FF9D?style=flat&logo=qiskit" />
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=270&color=0:080D18,45:10283A,100:00D6B2&text=LAKSHMI%20M.B.&fontColor=EAFBFF&fontSize=62&fontAlignY=42&desc=ASPIRING%20AI%20ENGINEER%20%7C%20INTELLIGENT%20SYSTEMS&descAlignY=63&descSize=14&animation=fadeIn" width="100%" alt="Lakshmi - Intelligence Frontier"/>
+
+<br/>
+
+### BUILDING TODAY. EXPLORING WHAT'S NEXT.
+
+**Applied AI · Machine Learning · Software Engineering · Quantum Computing**
+
+<a href="https://github.com/LakshmiMB-tech">GITHUB</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/lakshmi-mb-a045b438b/">LINKEDIN</a>
+
 </div>
 
-### 🔍 RESEARCH DOMAIN VECTORS
-| VECTOR | STATUS | FOCUS |
-| :--- | :--- | :--- |
-| **Hybrid VQC** | 🟢 LIVE | High-dim feature extraction |
-| **Production MLOps** | 🟡 INTEGRATING | CI/CD for LLM inference |
-| **Affective Computing** | 🔵 RESEARCHING | Panic prediction systems |
+---
+
+## A LITTLE ABOUT WHAT I DO
+
+I'm interested in understanding how intelligent systems work and building things that make practical use of AI.
+
+I enjoy working with Python, machine learning and LLM-based applications. I'm particularly curious about model behaviour, interpretability and how we can make AI systems more reliable.
+
+I'm also exploring quantum computing and the possibilities of hybrid quantum-classical machine learning.
+
+I learn by building, experimenting, questioning results and documenting what I discover.
 
 ---
 
-### 📰 GLOBAL AI & QUANTUM INTELLIGENCE FEED
-*Live intelligence streams injected via GitHub Actions.*
+## AREAS I'M EXPLORING
+
+| FIELD | CURRENT INTERESTS |
+|:---|:---|
+| AI Engineering | Intelligent applications, ML systems |
+| Generative AI | LLMs, RAG, agentic workflows |
+| AI Research | Transformer behaviour, interpretability |
+| Machine Learning | Model evaluation, explainability |
+| Quantum Computing | Quantum circuits, hybrid quantum-classical ML |
+| Software Engineering | Backend systems, APIs, testing |
 
 ---
 
 <div align="center">
-  <a href="mailto:lakshmi@mblakshmi.tech"><img src="https://img.shields.io/badge/SECURE_LINK-LAKSHMI@MBLAKSHMI.TECH-00FF9D?style=for-the-badge&logo=protonmail" /></a>
-  <a href="https://mblakshmi.tech"><img src="https://img.shields.io/badge/DOMAIN-MBLAKSHMI.TECH-00FF9D?style=for-the-badge&logo=internetexplorer" /></a>
+
+**LMB / 01 — INTELLIGENCE FRONTIER**
+
+*Build with curiosity. Experiment with purpose.*
+
 </div>
